@@ -51,37 +51,16 @@
     <td align="center" width="120">
       <a href="https://www.python.org/">
         <img src="https://skillicons.dev/icons?i=py" width="55" height="55" alt="Python"/>
-        <br/><sub><b>Python 3.11+</b></sub>
       </a>
     </td>
     <td align="center" width="120">
       <a href="https://fastapi.tiangolo.com/">
         <img src="https://skillicons.dev/icons?i=fastapi" width="55" height="55" alt="FastAPI"/>
-        <br/><sub><b>FastAPI</b></sub>
       </a>
     </td>
     <td align="center" width="120">
       <a href="https://docs.pydantic.dev/">
         <img src="https://cdn.simpleicons.org/pydantic/E92063" width="55" height="55" alt="Pydantic"/>
-        <br/><sub><b>Pydantic v2</b></sub>
-      </a>
-    </td>
-    <td align="center" width="120">
-      <a href="https://www.uvicorn.org/">
-        <img src="https://img.shields.io/badge/🦄-499848?style=for-the-badge" height="55" alt="Uvicorn"/>
-        <br/><sub><b>Uvicorn</b></sub>
-      </a>
-    </td>
-    <td align="center" width="120">
-      <a href="http://localhost:8000/docs">
-        <img src="https://img.shields.io/badge/-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" height="55" alt="Swagger"/>
-        <br/><sub><b>Swagger UI</b></sub>
-      </a>
-    </td>
-    <td align="center" width="120">
-      <a href="https://github.com/">
-        <img src="https://skillicons.dev/icons?i=github" width="55" height="55" alt="GitHub"/>
-        <br/><sub><b>GitHub</b></sub>
       </a>
     </td>
   </tr>
